@@ -1,3 +1,4 @@
+. 22
 1) 限时活动的资源找回（例如：test副本活动）  
 	1.在数据库tb_retrieve表中增加test字段  
 	2.在common.retrieve结构中增加test字段  
