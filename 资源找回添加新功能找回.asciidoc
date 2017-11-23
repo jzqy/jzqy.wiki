@@ -1,15 +1,24 @@
-1) 限时活动的资源找回（例如：test副本活动）  
-. * 在数据库tb_retrieve表中增加test字段  
-. 在common.retrieve结构中增加test字段  
-. 在db_query_gbm_data协议中的load_retrieve接口中增加test字段  
-. 在retrieve_mgr中map_copy_mgr_opt接口中增加map_type判断  
-. 在db_retrieve_update中(ADD, MOD操作)增加test字段  
-. 在gwi_retrieve_update中（MOD操作）增加test字段  
-. 在get_retrieve_times中 tbl_retrieve_function_id中增加test对应的function_id  
-. 在get_retrieve_times - tbl_retrieve_times 中增加相应的 function_id 找回资源次数的逻辑      
-. 在retrieve_query中get_retrieve_daily接口添加对应判断（参考其他）  
-. 利用player.retrieve中update_retrieve接口在对应的逻辑处更新玩家已经用过的次数  
-. 在player.retrieve中的tbl_retrieve_function_id增加test对应的function_id  
+##### 限时活动的资源找回（例如：test副本活动）
+1.在数据库tb_retrieve表中增加test字段
+2.在common.retrieve结构中增加test字段
+3.在db_query_gbm_data协议中的load_retrieve接口中增加test字段
+4.在retrieve_mgr中map_copy_mgr_opt接口中增加map_type判断
+5.在db_retrieve_update中(ADD, MOD操作)增加test字段
+6.在gwi_retrieve_update中（MOD操作）增加test字段
+7.在get_retrieve_times中 tbl_retrieve_function_id中增加test对应的function_id
+8.在get_retrieve_times - tbl_retrieve_times 中增加相应的 function_id 找回资源次数的逻辑
+```
+	判断该活动是否有times_type
+	if 有 then
+		判断找回次数是否与实际找回次数相等
+		if 不相等 then 需要手动添加 end
+		if 相等 then 不需要处理 end
+	end
+	if 没有 then 需要手动添加 end
+```
+9.在retrieve_query中get_retrieve_daily接口添加对应判断（参考其他）
+10.利用player.retrieve中update_retrieve接口在对应的逻辑处更新玩家已经用过的次数
+11.在player.retrieve中的tbl_retrieve_function_id增加test对应的function_id
 
-2）不限时活动的资源找回  
-	实现1）中的7,8,9,10,11步骤即可  
+##### 不限时活动的资源找回
+1. 实现1）中的7,8,9,10,11步骤即可
