@@ -1,5 +1,5 @@
 1) 限时活动的资源找回（例如：test副本活动）  
-. 在数据库tb_retrieve表中增加test字段  
+. * 在数据库tb_retrieve表中增加test字段  
 . 在common.retrieve结构中增加test字段  
 . 在db_query_gbm_data协议中的load_retrieve接口中增加test字段  
 . 在retrieve_mgr中map_copy_mgr_opt接口中增加map_type判断  
