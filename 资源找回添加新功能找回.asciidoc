@@ -20,5 +20,5 @@
 10.利用player.retrieve中update_retrieve接口在对应的逻辑处更新玩家已经用过的次数    
 11.在player.retrieve中的tbl_retrieve_function_id增加test对应的function_id    
 
-##### 不限时活动的资源找回  
+#### 不限时活动的资源找回  
 1. 实现1）中的7,8,9,10,11步骤即可    
