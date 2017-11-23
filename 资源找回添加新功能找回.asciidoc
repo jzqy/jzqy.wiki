@@ -1,11 +1,11 @@
 ##### 限时活动的资源找回（例如：test副本活动）
-1.在数据库tb_retrieve表中增加test字段    
-2.在common.retrieve结构中增加test字段    
-3.在db_query_gbm_data协议中的load_retrieve接口中增加test字段    
-4.在retrieve_mgr中map_copy_mgr_opt接口中增加map_type判断    
-5.在db_retrieve_update中(ADD, MOD操作)增加test字段    
-6.在gwi_retrieve_update中（MOD操作）增加test字段    
-7.在get_retrieve_times中 tbl_retrieve_function_id中增加test对应的function_id    
+1. 在数据库tb_retrieve表中增加test字段    
+2. 在common.retrieve结构中增加test字段    
+3. 在db_query_gbm_data协议中的load_retrieve接口中增加test字段    
+4. 在retrieve_mgr中map_copy_mgr_opt接口中增加map_type判断    
+5. 在db_retrieve_update中(ADD, MOD操作)增加test字段    
+6. 在gwi_retrieve_update中（MOD操作）增加test字段    
+7. 在get_retrieve_times中 tbl_retrieve_function_id中增加test对应的function_id    
 8.在get_retrieve_times - tbl_retrieve_times 中增加相应的 function_id 找回资源次数的逻辑    
 ```
 	判断该活动是否有times_type
